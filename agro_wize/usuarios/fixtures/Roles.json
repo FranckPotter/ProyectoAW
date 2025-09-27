@@ -1,0 +1,50 @@
+[
+  {
+    "model": "usuarios.rol",
+    "pk": 1,
+    "fields": {
+      "nombre": "Administrador",
+      "descripcion": "Acceso total al sistema"
+    }
+  },
+  {
+    "model": "usuarios.rol",
+    "pk": 2,
+    "fields": {
+      "nombre": "Técnico",
+      "descripcion": "Gestión técnica de cultivos y labores"
+    }
+  },
+  {
+    "model": "usuarios.rol",
+    "pk": 3,
+    "fields": {
+      "nombre": "Productor",
+      "descripcion": "Dueño o responsable de fincas"
+    }
+  },
+  {
+    "model": "usuarios.rol",
+    "pk": 4,
+    "fields": {
+      "nombre": "Operador",
+      "descripcion": "Personal que registra labores en campo"
+    }
+  },
+  {
+    "model": "usuarios.rol",
+    "pk": 5,
+    "fields": {
+      "nombre": "Jefe de Campo",
+      "descripcion": "Supervisa y coordina el trabajo en finca"
+    }
+  },
+  {
+    "model": "usuarios.rol",
+    "pk": 6,
+    "fields": {
+      "nombre": "Contador",
+      "descripcion": "Gestión de finanzas, ingresos y egresos"
+    }
+  }
+]
